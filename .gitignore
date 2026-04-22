@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Data (large datasets — download locally)
+data/
+artifacts/
+
+# Notebooks outputs
+notebooks/.ipynb_checkpoints/
+notebooks/outputs/
+
+# Misc
+.DS_Store
+*.log
+*.tmp

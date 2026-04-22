@@ -1,0 +1,17 @@
+V2_REQUIRED_COLUMNS = [
+    "sample_id",
+    "source",
+    "source_record_id",
+    "medication_text",
+    "raw_medication_text",
+    "chief_complaint_text",
+    "raw_condition_text",
+    "duration_days",
+    "icd_10_code",
+    "icd_10_description",
+    "label_quality",
+    "supervision_type",
+    "mapping_method",
+    "mapping_confidence",
+    "split",
+]
